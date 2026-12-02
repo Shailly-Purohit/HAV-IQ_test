@@ -1,0 +1,14 @@
+{
+  "components" : [ {
+    "prefixes" : [ "force-app/main/default/aura/BulkBatch3Aura/" ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/aura/BulkBatch3Aura/BulkBatch3Aura.cmp",
+    "label" : "AuraDefinitionBundle:BulkBatch3Aura"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/pages/BulkBatch2Page.page-meta.xml" ],
+    "primary" : "force-app/main/default/pages/BulkBatch2Page.page",
+    "label" : "ApexPage:BulkBatch2Page"
+  } ],
+  "sourceBranch" : "dev"
+}
