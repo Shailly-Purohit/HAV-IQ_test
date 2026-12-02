@@ -1,0 +1,27 @@
+{
+ "deployment": "a06fj00000RFaurAAD",
+ "components": [
+  {
+   "type": "LightningComponentBundle",
+   "fullName": "bulkBatch3Panel",
+   "lastModifiedDate": null,
+   "files": [
+    "lwc/bulkBatch3Panel/bulkBatch3Panel.html",
+    "lwc/bulkBatch3Panel/bulkBatch3Panel.js",
+    "lwc/bulkBatch3Panel/bulkBatch3Panel.js-meta.xml"
+   ]
+  },
+  {
+   "type": "LightningComponentBundle",
+   "fullName": "bulkBatch3Panel/bulkBatch3Panel.html",
+   "lastModifiedDate": "2026-11-26T17:05:09.000Z",
+   "files": []
+  },
+  {
+   "type": "LightningComponentBundle",
+   "fullName": "bulkBatch3Panel/bulkBatch3Panel.js",
+   "lastModifiedDate": "2026-11-26T17:05:09.000Z",
+   "files": []
+  }
+ ]
+}
