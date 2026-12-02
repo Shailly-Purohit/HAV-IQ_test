@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/BulkBatch2Utility.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/BulkBatch2Utility.cls",
+    "label" : "ApexClass:BulkBatch2Utility"
+  } ],
+  "sourceBranch" : "dev"
+}
