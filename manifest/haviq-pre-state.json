@@ -1,0 +1,14 @@
+{
+ "deployment": "a06fj00000RFXQjAAP",
+ "components": [
+  {
+   "type": "ApexClass",
+   "fullName": "BulkBatch2Utility",
+   "lastModifiedDate": "2026-11-26T17:23:55.000Z",
+   "files": [
+    "classes/BulkBatch2Utility.cls",
+    "classes/BulkBatch2Utility.cls-meta.xml"
+   ]
+  }
+ ]
+}
