@@ -8,3 +8,4 @@ force-app/main/default/aiApplications
 force-app/main/default/aiAssistantTemplates
 force-app/main/default/aiScoringModelDefinitions
 force-app/main/default/aiUsecaseDefinitions
+force-app/main/default/classes
