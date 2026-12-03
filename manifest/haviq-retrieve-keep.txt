@@ -1,11 +1,1 @@
-force-app/main/default/AccountForecastSettings
-force-app/main/default/accessControlPolicies
-force-app/main/default/accountPlanObjMeasCalcDefs
-force-app/main/default/accountRelationshipShareRules
-force-app/main/default/accountingFieldMappings
-force-app/main/default/aiApplicationConfigs
-force-app/main/default/aiApplications
-force-app/main/default/aiAssistantTemplates
-force-app/main/default/aiScoringModelDefinitions
-force-app/main/default/aiUsecaseDefinitions
 force-app/main/default/classes
