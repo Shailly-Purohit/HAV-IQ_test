@@ -1,1 +1,2 @@
+force-app/main/default/animationRules
 force-app/main/default/classes

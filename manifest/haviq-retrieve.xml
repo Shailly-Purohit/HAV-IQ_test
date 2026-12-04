@@ -7,6 +7,11 @@
 -->
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
+        <members>AnimationRule_Dec3</members>
+        <name>AnimationRule</name>
+    </types>
+    <types>
+        <members>ApexClassDec3</members>
         <members>HelloIRISTest</members>
         <name>ApexClass</name>
     </types>
