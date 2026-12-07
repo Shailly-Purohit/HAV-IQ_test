@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ "force-app/main/default/aura/AuraComponentDec3/" ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/aura/AuraComponentDec3/AuraComponentDec3.cmp",
-    "label" : "AuraDefinitionBundle:AuraComponentDec3"
-  } ],
-  "sourceBranch" : "dev1"
-}
