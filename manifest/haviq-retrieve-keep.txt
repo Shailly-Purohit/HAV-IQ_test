@@ -1,3 +1,0 @@
-force-app/main/default/animationRules
-force-app/main/default/classes
-force-app/main/default/triggers
