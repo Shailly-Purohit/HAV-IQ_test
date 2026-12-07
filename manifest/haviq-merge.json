@@ -1,9 +1,0 @@
-{
-  "commitMessage" : "Deploy: QA → Production [haviq] [haviq-dep:a06fj00000RcFePAAV]",
-  "decisions" : {
-    "sfdx-project.json" : "source"
-  },
-  "rules" : [ ],
-  "targetBranch" : "production",
-  "workItemBranch" : "feature/auradef-trials2-dec7"
-}
