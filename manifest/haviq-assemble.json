@@ -1,0 +1,29 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/animationRules/AnimationRule_Dec3.animationRule-meta.xml",
+    "label" : "AnimationRule:AnimationRule_Dec3"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/TriggerDec3Test.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/TriggerDec3Test.cls",
+    "label" : "ApexClass:TriggerDec3Test"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/ApexClassDec3.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/ApexClassDec3.cls",
+    "label" : "ApexClass:ApexClassDec3"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/HelloIRISTest.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/HelloIRISTest.cls",
+    "label" : "ApexClass:HelloIRISTest"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/triggers/TriggerDec3.trigger-meta.xml" ],
+    "primary" : "force-app/main/default/triggers/TriggerDec3.trigger",
+    "label" : "ApexTrigger:TriggerDec3"
+  } ],
+  "sourceBranch" : "dev1"
+}
