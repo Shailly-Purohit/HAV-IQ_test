@@ -1,0 +1,41 @@
+{
+ "summary": {
+  "files": 3,
+  "bothChanged": 1,
+  "policyResolved": 0,
+  "decided": 0,
+  "conflicts": 1
+ },
+ "policy": [],
+ "conflicts": [
+  {
+   "path": "sfdx-project.json",
+   "type": "Other",
+   "kind": "add/add",
+   "engine": "git",
+   "entries": [],
+   "base": null,
+   "source": "b21bb42141ee5c9e18dfea3a37fc3cf9239a9832",
+   "target": "8e0d6d4c472ea4a62f06f839df719f64b527b5af",
+   "binary": false,
+   "sizes": {
+    "base": null,
+    "source": 220,
+    "target": 219
+   },
+   "sourceChange": {
+    "author": "HAV-IQ CI",
+    "date": "2026-12-07T13:02:56Z",
+    "subject": "Deploy: Dev1 \u2192 QA [haviq] [haviq-dep:a06fj00000RcDazAAF]"
+   },
+   "targetChange": {
+    "author": "HAV-IQ CI",
+    "date": "2026-11-24T12:23:26Z",
+    "subject": "Deploy: Dev \u2192 QA [haviq] [haviq-dep:a06fj00000Qii4oAAB]"
+   }
+  }
+ ],
+ "workItemBranch": "feature/auradef-trials2-dec7",
+ "targetHead": "12b2a96e72f686953e5fa648d1bbe68f518d0d0c",
+ "sourceHead": "966a1912a8d401ec46acfda15a06419309465713"
+}
