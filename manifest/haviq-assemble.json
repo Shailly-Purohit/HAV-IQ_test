@@ -1,0 +1,14 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/brandingSets/BrandingSet_Dec3.brandingSet-meta.xml",
+    "label" : "BrandingSet:BrandingSet_Dec3"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Opportunity/businessProcesses/BusinessProcess_Dec3.businessProcess-meta.xml",
+    "label" : "BusinessProcess:Opportunity.BusinessProcess_Dec3"
+  } ],
+  "sourceBranch" : "dev1"
+}
