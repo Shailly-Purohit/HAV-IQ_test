@@ -1,0 +1,14 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/corsWhitelistOrigins/CorsOrigin_Dec3.corsWhitelistOrigin-meta.xml",
+    "label" : "CorsWhitelistOrigin:CorsOrigin_Dec3"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/cspTrustedSites/CspTrustedSite_Dec3.cspTrustedSite-meta.xml",
+    "label" : "CspTrustedSite:CspTrustedSite_Dec3"
+  } ],
+  "sourceBranch" : "dev1"
+}
