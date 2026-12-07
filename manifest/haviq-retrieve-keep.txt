@@ -1,2 +1,0 @@
-force-app/main/default/corsWhitelistOrigins
-force-app/main/default/cspTrustedSites
