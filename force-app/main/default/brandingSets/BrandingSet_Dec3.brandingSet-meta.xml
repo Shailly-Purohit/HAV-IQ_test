@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BrandingSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brandingSetProperty>
+        <propertyName>primaryColor</propertyName>
+        <propertyValue>#1589EE</propertyValue>
+    </brandingSetProperty>
+    <brandingSetProperty>
+        <propertyName>secondaryColor</propertyName>
+        <propertyValue>#16325C</propertyValue>
+    </brandingSetProperty>
+    <brandingSetProperty>
+        <propertyName>bodyTextColor</propertyName>
+        <propertyValue>#080707</propertyValue>
+    </brandingSetProperty>
+    <description>Demo branding set created Dec-3</description>
+    <masterLabel>Branding Set Dec-3</masterLabel>
+</BrandingSet>
