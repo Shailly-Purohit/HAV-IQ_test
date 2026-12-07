@@ -1,0 +1,7 @@
+{
+  "commitMessage" : "Deploy: Dev1 → QA [haviq] [haviq-dep:a06fj00000RcDazAAF]",
+  "decisions" : { },
+  "rules" : [ ],
+  "targetBranch" : "qa",
+  "workItemBranch" : "feature/auradef-trials2-dec7"
+}
