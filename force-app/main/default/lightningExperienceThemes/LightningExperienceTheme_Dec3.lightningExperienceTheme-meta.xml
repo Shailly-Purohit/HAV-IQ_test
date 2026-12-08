@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningExperienceTheme xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultBrandingSet>BrandingSet_Dec3</defaultBrandingSet>
+    <description>Demo Lightning Experience theme created Dec-3</description>
+    <masterLabel>Theme Dec-3</masterLabel>
+    <shouldOverrideLoadingImage>false</shouldOverrideLoadingImage>
+</LightningExperienceTheme>
