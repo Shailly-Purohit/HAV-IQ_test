@@ -1,0 +1,14 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec08_Utils.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec08_Utils.cls",
+    "label" : "ApexClass:Dec08_Utils"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec08_UtilsTest.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec08_UtilsTest.cls",
+    "label" : "ApexClass:Dec08_UtilsTest"
+  } ],
+  "sourceBranch" : "dev1"
+}
