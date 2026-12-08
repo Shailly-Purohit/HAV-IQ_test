@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/customPermissions/Dec08_Demo_Access.customPermission-meta.xml",
+    "label" : "CustomPermission:Dec08_Demo_Access"
+  } ],
+  "sourceBranch" : "dev1"
+}
