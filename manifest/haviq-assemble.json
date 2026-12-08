@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/permissionsets/Dec08_Demo_PermSet.permissionset-meta.xml",
+    "label" : "PermissionSet:Dec08_Demo_PermSet"
+  } ],
+  "sourceBranch" : "dev1"
+}
