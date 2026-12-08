@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Demo Lightning Message Service channel for cross-component messaging</description>
+    <isExposed>true</isExposed>
+    <lightningMessageFields>
+        <description>Record Id payload</description>
+        <fieldName>recordId</fieldName>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <description>Free-form message payload</description>
+        <fieldName>message</fieldName>
+    </lightningMessageFields>
+    <masterLabel>LMC Dec-3</masterLabel>
+</LightningMessageChannel>
