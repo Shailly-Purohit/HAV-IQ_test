@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/workflows/Account.workflow-meta.xml",
+    "label" : "Workflow:Account"
+  } ],
+  "sourceBranch" : "dev1"
+}
