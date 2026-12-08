@@ -1,0 +1,7 @@
+{
+  "commitMessage" : "Deploy: Dev1 → QA [haviq] [haviq-dep:a06fj00000Rh6PBAAZ]",
+  "decisions" : { },
+  "rules" : [ ],
+  "targetBranch" : "qa",
+  "workItemBranch" : "feature/workflow-dec08"
+}
