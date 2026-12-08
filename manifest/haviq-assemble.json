@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/pages/Dec08_HelloPage.page-meta.xml" ],
+    "primary" : "force-app/main/default/pages/Dec08_HelloPage.page",
+    "label" : "ApexPage:Dec08_HelloPage"
+  } ],
+  "sourceBranch" : "dev1"
+}
