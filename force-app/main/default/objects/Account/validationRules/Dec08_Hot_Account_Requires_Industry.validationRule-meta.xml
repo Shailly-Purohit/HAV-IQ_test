@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dec08_Hot_Account_Requires_Industry</fullName>
+    <active>true</active>
+    <description>Dec-08 demo: Hot accounts must have an Industry.</description>
+    <errorConditionFormula>AND(ISPICKVAL(Rating, &apos;Hot&apos;), ISBLANK(TEXT(Industry)))</errorConditionFormula>
+    <errorDisplayField>Industry</errorDisplayField>
+    <errorMessage>Industry is required when Rating is Hot.</errorMessage>
+</ValidationRule>
