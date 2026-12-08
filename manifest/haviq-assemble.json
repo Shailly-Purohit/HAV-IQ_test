@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/objects/Account/validationRules/Dec08_Hot_Account_Requires_Industry.validationRule-meta.xml",
-    "label" : "ValidationRule:Account.Dec08_Hot_Account_Requires_Industry"
-  } ],
-  "sourceBranch" : "dev1"
-}
