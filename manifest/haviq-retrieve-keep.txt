@@ -1,2 +1,0 @@
-force-app/main/default/mutingpermissionsets
-force-app/main/default/redirectWhitelistUrls
