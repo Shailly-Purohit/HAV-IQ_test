@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>Dec08_Set_Rating_Warm</fullName>
+        <description>Dec-08 demo field update — sets Account Rating to Warm.</description>
+        <field>Rating</field>
+        <literalValue>Warm</literalValue>
+        <name>Dec08 Set Rating Warm</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>
