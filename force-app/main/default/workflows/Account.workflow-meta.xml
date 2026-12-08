@@ -47,4 +47,15 @@
         <description>Batch 5 workflow rule deployment test</description>
         <triggerType>onCreateOrTriggeringUpdate</triggerType>
     </rules>
+    <fieldUpdates>
+        <fullName>Dec08_Set_Rating_Warm</fullName>
+        <description>Dec-08 demo field update — sets Account Rating to Warm.</description>
+        <field>Rating</field>
+        <literalValue>Warm</literalValue>
+        <name>Dec08 Set Rating Warm</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
 </Workflow>
