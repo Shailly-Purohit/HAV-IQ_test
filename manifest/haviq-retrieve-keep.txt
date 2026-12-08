@@ -1,0 +1,2 @@
+force-app/main/default/lightningExperienceThemes
+force-app/main/default/messageChannels
