@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/objects/Account/fields/Dec08_Status__c.field-meta.xml",
-    "label" : "CustomField:Account.Dec08_Status__c"
-  } ],
-  "sourceBranch" : "dev1"
-}
