@@ -1,0 +1,14 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/queues/Queue_Dec3.queue-meta.xml",
+    "label" : "Queue:Queue_Dec3"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/roles/Role_Dec3.role-meta.xml",
+    "label" : "Role:Role_Dec3"
+  } ],
+  "sourceBranch" : "dev1"
+}
