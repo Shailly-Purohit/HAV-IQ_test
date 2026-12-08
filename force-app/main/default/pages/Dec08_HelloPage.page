@@ -1,0 +1,7 @@
+<apex:page >
+    <apex:pageBlock title="Dec08 Hello">
+        <apex:pageBlockSection >
+            <p>Hello from a Visualforce page created Dec-08.</p>
+        </apex:pageBlockSection>
+    </apex:pageBlock>
+</apex:page>
