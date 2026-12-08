@@ -1,0 +1,6 @@
+<apex:component >
+    <apex:attribute name="message" type="String" required="true" description="Banner text to display"/>
+    <div style="padding:8px 12px;background:#e3f3ff;border-left:4px solid #1b96ff;">
+        <strong>Dec-08:</strong> {!message}
+    </div>
+</apex:component>
