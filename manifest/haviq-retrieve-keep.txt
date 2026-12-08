@@ -1,0 +1,2 @@
+force-app/main/default/queues
+force-app/main/default/roles
