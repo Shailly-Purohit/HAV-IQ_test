@@ -7,20 +7,8 @@
 -->
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>Dec08_Priority</members>
-        <name>GlobalValueSet</name>
-    </types>
-    <types>
-        <members>Dec08_Remote</members>
-        <name>RemoteSiteSetting</name>
-    </types>
-    <types>
-        <members>Dec08_Trusted</members>
-        <name>CspTrustedSite</name>
-    </types>
-    <types>
-        <members>Dec08_Demo_App</members>
-        <name>CustomApplication</name>
+        <members>Dec09_Demo_PermSet</members>
+        <name>PermissionSet</name>
     </types>
     <version>64.0</version>
 </Package>
