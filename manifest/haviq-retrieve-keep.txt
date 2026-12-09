@@ -1,0 +1,4 @@
+force-app/main/default/applications
+force-app/main/default/cspTrustedSites
+force-app/main/default/globalValueSets
+force-app/main/default/remoteSiteSettings
