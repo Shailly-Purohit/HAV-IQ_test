@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Dec09 metadata retrieval and deployment test</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Dec09_Test_Email_Template</name>
+    <style>none</style>
+    <subject>Dec09 EmailTemplate Deployment Test</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>
