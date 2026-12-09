@@ -1,0 +1,14 @@
+{
+  "components" : [ {
+    "prefixes" : [ "force-app/main/default/lwc/dec08HelloLwc/" ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/lwc/dec08HelloLwc/dec08HelloLwc.js",
+    "label" : "LightningComponentBundle:dec08HelloLwc"
+  }, {
+    "prefixes" : [ "force-app/main/default/aura/Dec08HelloAura/" ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/aura/Dec08HelloAura/Dec08HelloAura.cmp",
+    "label" : "AuraDefinitionBundle:Dec08HelloAura"
+  } ],
+  "sourceBranch" : "dev1"
+}
