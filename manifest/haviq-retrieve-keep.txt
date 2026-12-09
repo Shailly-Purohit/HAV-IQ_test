@@ -1,4 +1,0 @@
-force-app/main/default/aura/Dec08HelloAura
-force-app/main/default/groups
-force-app/main/default/lwc/dec08HelloLwc
-force-app/main/default/roles
