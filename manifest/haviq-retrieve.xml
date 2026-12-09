@@ -14,13 +14,5 @@
         <members>Dec08HelloAura</members>
         <name>AuraDefinitionBundle</name>
     </types>
-    <types>
-        <members>Dec08_Demo_Role</members>
-        <name>Role</name>
-    </types>
-    <types>
-        <members>Dec08_Demo_Group</members>
-        <name>Group</name>
-    </types>
     <version>64.0</version>
 </Package>
