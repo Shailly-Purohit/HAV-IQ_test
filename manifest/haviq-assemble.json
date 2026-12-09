@@ -1,0 +1,99 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/pages/Dec09_HelloPage.page-meta.xml" ],
+    "primary" : "force-app/main/default/pages/Dec09_HelloPage.page",
+    "label" : "ApexPage:Dec09_HelloPage"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/components/Dec09_HelloComponent.component-meta.xml" ],
+    "primary" : "force-app/main/default/components/Dec09_HelloComponent.component",
+    "label" : "ApexComponent:Dec09_HelloComponent"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/email/unfiled$public/Dec09_Test_Email_Template.email-meta.xml" ],
+    "primary" : "force-app/main/default/email/unfiled$public/Dec09_Test_Email_Template.email",
+    "label" : "EmailTemplate:unfiled$public/Dec09_Test_Email_Template"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/profiles/Dec09_Test_Profile.profile-meta.xml",
+    "label" : "Profile:Dec09_Test_Profile"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/duplicateRules/Contact.Dec09_Duplicate_Rule.duplicateRule-meta.xml",
+    "label" : "DuplicateRule:Contact.Dec09_Duplicate_Rule"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/dataSources/Dec09_Test_External_Data_Source.dataSource-meta.xml",
+    "label" : "ExternalDataSource:Dec09_Test_External_Data_Source"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/approvalProcesses/Opportunity.Dec09_Approval_Process.approvalProcess-meta.xml",
+    "label" : "ApprovalProcess:Opportunity.Dec09_Approval_Process"
+  }, {
+    "prefixes" : [ "force-app/main/default/objects/Dec09_Config__mdt/" ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Dec09_Config__mdt/Dec09_Config__mdt.object-meta.xml",
+    "label" : "CustomObject:Dec09_Config__mdt"
+  }, {
+    "prefixes" : [ "force-app/main/default/objects/Dec09_Shared__c/" ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Dec09_Shared__c/Dec09_Shared__c.object-meta.xml",
+    "label" : "CustomObject:Dec09_Shared__c"
+  }, {
+    "prefixes" : [ "force-app/main/default/objects/Dec09_Demo__c/" ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Dec09_Demo__c/Dec09_Demo__c.object-meta.xml",
+    "label" : "CustomObject:Dec09_Demo__c"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Dec09_Config__mdt/fields/Value__c.field-meta.xml",
+    "label" : "CustomField:Dec09_Config__mdt.Value__c"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Account/fields/Dec09_Status__c.field-meta.xml",
+    "label" : "CustomField:Account.Dec09_Status__c"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec09_ContactTriggerTest.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec09_ContactTriggerTest.cls",
+    "label" : "ApexClass:Dec09_ContactTriggerTest"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec09_Utils.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec09_Utils.cls",
+    "label" : "ApexClass:Dec09_Utils"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec09_UtilsTest.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec09_UtilsTest.cls",
+    "label" : "ApexClass:Dec09_UtilsTest"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec08_ContactTriggerTest.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec08_ContactTriggerTest.cls",
+    "label" : "ApexClass:Dec08_ContactTriggerTest"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/flows/Dec09_Hello_Flow.flow-meta.xml",
+    "label" : "Flow:Dec09_Hello_Flow"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Account/validationRules/Dec09_Website_Https.validationRule-meta.xml",
+    "label" : "ValidationRule:Account.Dec09_Website_Https"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/profiles/Admin.profile-meta.xml",
+    "label" : "Profile:Admin"
+  } ],
+  "sourceBranch" : "dev1"
+}
