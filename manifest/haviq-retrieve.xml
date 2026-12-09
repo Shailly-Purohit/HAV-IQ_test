@@ -7,12 +7,20 @@
 -->
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>dec08HelloLwc</members>
-        <name>LightningComponentBundle</name>
+        <members>Dec08_Priority</members>
+        <name>GlobalValueSet</name>
     </types>
     <types>
-        <members>Dec08HelloAura</members>
-        <name>AuraDefinitionBundle</name>
+        <members>Dec08_Remote</members>
+        <name>RemoteSiteSetting</name>
+    </types>
+    <types>
+        <members>Dec08_Trusted</members>
+        <name>CspTrustedSite</name>
+    </types>
+    <types>
+        <members>Dec08_Demo_App</members>
+        <name>CustomApplication</name>
     </types>
     <version>64.0</version>
 </Package>
