@@ -7,8 +7,8 @@
 -->
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>Dec08_Remote</members>
-        <name>RemoteSiteSetting</name>
+        <members>dec09HelloLwc</members>
+        <name>LightningComponentBundle</name>
     </types>
     <version>64.0</version>
 </Package>
