@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>Dec09_Website_Https</fullName>
-    <active>true</active>
-    <description>Dec-09 demo — Account Website must use https</description>
-    <errorConditionFormula>AND(NOT(ISBLANK(Website)), NOT(BEGINS(Website, &quot;https://&quot;)))</errorConditionFormula>
-    <errorDisplayField>Website</errorDisplayField>
-    <errorMessage>Website must start with https:// (Dec-09 rule)</errorMessage>
-</ValidationRule>

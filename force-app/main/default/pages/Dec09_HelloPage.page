@@ -1,4 +1,0 @@
-<apex:page >
-    <h1>Dec-09 Hello Page</h1>
-    <p>This is a Visualforce demo page.</p>
-</apex:page>
