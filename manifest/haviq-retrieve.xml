@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAV-IQ delta manifest — auto-generated per deploy.
+  Lists ONLY the components selected for this specific deploy.
+  Components NOT listed here are NOT removed from the target org.
+  Destructive removals go in manifest/destructiveChanges.xml.
+-->
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Dec09_ContactTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+    <types>
+        <members>Dec09_Demo_PermSet</members>
+        <members>HAVIQ_Encrypted_Data_Access_Permanent</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Dec09_Demo_PSGroup</members>
+        <name>PermissionSetGroup</name>
+    </types>
+    <types>
+        <members>Dec09_Demo_Access</members>
+        <name>CustomPermission</name>
+    </types>
+    <types>
+        <members>Dec09_Demo_Role</members>
+        <name>Role</name>
+    </types>
+    <types>
+        <members>Dec09_Demo_Group</members>
+        <name>Group</name>
+    </types>
+    <types>
+        <members>dec09HelloLwc</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <types>
+        <members>Dec09HelloAura</members>
+        <name>AuraDefinitionBundle</name>
+    </types>
+    <types>
+        <members>Dec09_App_Page</members>
+        <name>FlexiPage</name>
+    </types>
+    <types>
+        <members>Dec09_Demo_App</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>Dec09_Demo__c</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>Dec09_Demo_RT</members>
+        <name>ReportType</name>
+    </types>
+    <types>
+        <members>Dec09_Named_Credential</members>
+        <name>NamedCredential</name>
+    </types>
+    <types>
+        <members>Dec09_External_Credential</members>
+        <name>ExternalCredential</name>
+    </types>
+    <types>
+        <members>Dec09_Connected_App</members>
+        <name>ConnectedApp</name>
+    </types>
+    <types>
+        <members>Dec09_Remote</members>
+        <name>RemoteSiteSetting</name>
+    </types>
+    <types>
+        <members>Dec09_Config.Default</members>
+        <name>CustomMetadata</name>
+    </types>
+    <types>
+        <members>Dec09_Priority</members>
+        <name>GlobalValueSet</name>
+    </types>
+    <types>
+        <members>Dec09_Config</members>
+        <name>StaticResource</name>
+    </types>
+    <types>
+        <members>Dec09_Trusted</members>
+        <name>CspTrustedSite</name>
+    </types>
+    <version>64.0</version>
+</Package>
