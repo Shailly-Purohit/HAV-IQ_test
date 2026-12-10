@@ -1,0 +1,8 @@
+<aura:component implements="flexipage:availableForAllPageTypes" access="global">
+    <aura:attribute name="greeting" type="String" default="Hello"/>
+    <lightning:card title="Dec-09 Aura">
+        <div class="slds-p-horizontal_medium">
+            <p>{!v.greeting}, from Dec-09 Aura</p>
+        </div>
+    </lightning:card>
+</aura:component>

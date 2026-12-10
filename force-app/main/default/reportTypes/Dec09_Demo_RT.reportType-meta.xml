@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Dec09_Demo__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>Dec-09 demo report type on Dec09_Demo__c</description>
+    <label>Dec09 Demo RT</label>
+    <sections>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Name</field>
+            <table>Dec09_Demo__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>CreatedDate</field>
+            <table>Dec09_Demo__c</table>
+        </columns>
+        <masterLabel>Dec09 Demo Fields</masterLabel>
+    </sections>
+</ReportType>
