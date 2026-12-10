@@ -1,0 +1,5 @@
+{
+  "greeting": "Hello from Dec-09",
+  "version": "1.0",
+  "enabled": true
+}
