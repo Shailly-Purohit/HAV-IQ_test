@@ -2904,7 +2904,6 @@ jobs:
           set -e
           git log -1 --pretty=%B > /tmp/haviq_msg.txt
           echo "$SF_JWT_KEY" > server.key
-          openssl pkey -in server.key -check -noout
           sf org login jwt --client-id ${{ vars.SF_CLIENT_ID_DEV1 }} --jwt-key-file server.key --username ${{ vars.SF_USERNAME_DEV1 }} --instance-url ${{ vars.SF_ORG_URL_DEV1 }} --alias haviq-source
           if [ -f .forceignore ]; then
             for T in $(grep -oE "<name>[A-Za-z]+</name>" manifest/haviq-retrieve.xml 2>/dev/null | sed "s/<[^>]*>//g" | sort -u); do
