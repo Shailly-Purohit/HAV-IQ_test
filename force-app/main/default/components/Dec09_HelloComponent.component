@@ -1,4 +1,0 @@
-<apex:component >
-    <apex:attribute name="greeting" type="String" default="Hello" description="Greeting text"/>
-    <p>{!greeting}, from the Dec-09 component</p>
-</apex:component>
