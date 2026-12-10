@@ -1,1 +1,1 @@
-force-app/main/default/triggers
+force-app/main/default/remoteSiteSettings
